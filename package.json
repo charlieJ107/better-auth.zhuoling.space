@@ -54,7 +54,7 @@
     "@types/pg": "^8.16.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "eslint": "^10.0.1",
+    "eslint": "^10.0.2",
     "eslint-config-next": "^16.1.6",
     "kysely-ctl": "^0.20.0",
     "tailwindcss": "^4",
